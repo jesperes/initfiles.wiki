@@ -1,4 +1,4 @@
-# setup-screens.sh
+# [setup-screens.sh](https://github.com/jesperes/initfiles/blob/master/setup-screens.sh)
 
 This script was written to try to workaround [this bug](https://github.com/linuxmint/Cinnamon/issues/6224) which causes the Linux Mint display applet to freeze the X server when resizing displays.
 
